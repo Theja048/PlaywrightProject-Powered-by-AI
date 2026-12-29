@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scripted QA Extent Report</title>
+  <style>
+    body{font:15px/1.5 Arial,sans-serif;margin:2rem auto;max-width:900px;padding:0 1rem;color:#202124;background:#f6f8fa}
+    header,.scenario{background:#fff;border:1px solid #dadce0;border-radius:8px;padding:1rem 1.25rem;margin:1rem 0}
+    .summary{display:flex;gap:1rem}.summary strong{color:#137333}.summary .failed{color:#b3261e}
+    .scenario h2{display:flex;justify-content:space-between;font-size:1.1rem}.scenario.passed h2 span{color:#137333}.scenario.failed h2 span{color:#b3261e}
+    li{margin:.6rem 0}pre{white-space:pre-wrap;color:#b3261e}
+  </style>
+</head>
+<body>
+  <header><h1>Scripted QA Extent Report</h1><div class="summary"><span>Scenarios: 15</span><strong>Passed: 15</strong><strong class="failed">Failed: 0</strong></div></header>
+  
+    <article class="scenario passed">
+      <h2>shows the empty state and clears all cart items <span>Passed</span></h2>
+      <p>Cart page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> Then the checkout item count should be 0</li><li><strong>passed</strong> When I open Checkout Items</li><li><strong>passed</strong> Then the empty cart message should be displayed</li><li><strong>passed</strong> And the Back to Shopping button should be visible</li><li><strong>passed</strong> When I return to Shopping</li><li><strong>passed</strong> And I add &quot;Mango&quot; to the cart</li><li><strong>passed</strong> And I add &quot;Apple&quot; to the cart</li><li><strong>passed</strong> And I open Checkout Items</li><li><strong>passed</strong> When I clear all cart items</li><li><strong>passed</strong> Then the empty cart message should be displayed</li><li><strong>passed</strong> And no cart item controls should be displayed</li><li><strong>passed</strong> And the Back to Shopping button should be visible</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>lists cart items with unit prices, quantities, and the grand total <span>Passed</span></h2>
+      <p>Cart page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I add &quot;Mango&quot; to the cart</li><li><strong>passed</strong> And I add &quot;Apple&quot; to the cart</li><li><strong>passed</strong> And I open Checkout Items</li><li><strong>passed</strong> Then the cart should show these items:</li><li><strong>passed</strong> And the grand total should be &quot;$3.20&quot;</li><li><strong>passed</strong> And these cart items should have quantity and removal controls:</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>updates totals when quantities change and an item is removed <span>Passed</span></h2>
+      <p>Cart page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I add &quot;Mango&quot; to the cart</li><li><strong>passed</strong> And I add &quot;Apple&quot; to the cart</li><li><strong>passed</strong> And I open Checkout Items</li><li><strong>passed</strong> When I increase the quantity of &quot;Mango&quot; once</li><li><strong>passed</strong> Then the quantity of &quot;Mango&quot; should be 2</li><li><strong>passed</strong> And the line total for &quot;Mango&quot; should be &quot;$2.00&quot;</li><li><strong>passed</strong> And the grand total should be &quot;$4.20&quot;</li><li><strong>passed</strong> When I decrease the quantity of &quot;Mango&quot; once</li><li><strong>passed</strong> Then the quantity of &quot;Mango&quot; should be 1</li><li><strong>passed</strong> And the line total for &quot;Mango&quot; should be &quot;$1.00&quot;</li><li><strong>passed</strong> And the grand total should be &quot;$3.20&quot;</li><li><strong>passed</strong> When I remove &quot;Apple&quot; from the cart</li><li><strong>passed</strong> Then &quot;Apple&quot; should not be in the cart</li><li><strong>passed</strong> And &quot;Mango&quot; should remain in the cart</li><li><strong>passed</strong> And the grand total should be &quot;$1.00&quot;</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>places an order and displays confirmation <span>Passed</span></h2>
+      <p>Cart page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I add &quot;Mango&quot; to the cart</li><li><strong>passed</strong> And I open Checkout Items</li><li><strong>passed</strong> And I place the order</li><li><strong>passed</strong> Then the order placed confirmation should be displayed</li><li><strong>passed</strong> And the purchase thank-you message should be displayed</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>shows Shopping tab and navigates to the Shopping page <span>Passed</span></h2>
+      <p>Home page Shopping navigation</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I open the Scripted QA login page</li><li><strong>passed</strong> When I sign in using username &quot;admin&quot; and password &quot;Pass@9211&quot;</li><li><strong>passed</strong> Then I should see the home page</li><li><strong>passed</strong> And the Shopping tab should be visible</li><li><strong>passed</strong> When I select the Shopping tab</li><li><strong>passed</strong> Then the Shopping products page should be displayed</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>preserves the authenticated navigation after opening Shopping <span>Passed</span></h2>
+      <p>Home page Shopping navigation</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I open the Scripted QA login page</li><li><strong>passed</strong> When I sign in using username &quot;admin&quot; and password &quot;Pass@9211&quot;</li><li><strong>passed</strong> Then I should see the home page</li><li><strong>passed</strong> When I select the Shopping tab</li><li><strong>passed</strong> Then the Shopping products page should be displayed</li><li><strong>passed</strong> And the authenticated navigation controls should remain visible</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>redirects signed-out visitors before they can see Shopping navigation <span>Passed</span></h2>
+      <p>Home page Shopping navigation</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I navigate directly to Home while signed out</li><li><strong>passed</strong> Then I should be redirected to the login page</li><li><strong>passed</strong> And the Shopping tab should not be available</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>displays product details and a cart action for catalog products <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> Then product &quot;Laptop&quot; should show category &quot;electronics&quot;, price &quot;$1000&quot;, and an Add to Cart action</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>displays product details and a cart action for catalog products <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> Then product &quot;Mango&quot; should show category &quot;Fruits&quot;, price &quot;$1&quot;, and an Add to Cart action</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>filters products by category, price, and search text <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I filter products by category &quot;Fruits&quot; and price &quot;Under $25&quot;</li><li><strong>passed</strong> Then the matching fruit products should be &quot;Mango, Apple, Dragon Fruit&quot;</li><li><strong>passed</strong> And the product &quot;Laptop&quot; should not be displayed</li><li><strong>passed</strong> When I reset the product filters and search for &quot;Mango&quot;</li><li><strong>passed</strong> Then only the product &quot;Mango&quot; should be displayed</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>shows an empty state when a search has no matches and restores products on reset <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I search for &quot;no-such-product-xyz&quot;</li><li><strong>passed</strong> Then the no matching products message should be displayed</li><li><strong>passed</strong> And no product cards should be displayed</li><li><strong>passed</strong> When I reset all product filters</li><li><strong>passed</strong> Then the product &quot;Mango&quot; should be displayed</li><li><strong>passed</strong> And the product &quot;Laptop&quot; should be displayed</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>adds a product and updates the cart item count <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I add &quot;Mango&quot; to the cart</li><li><strong>passed</strong> Then the checkout item count should be 1</li><li><strong>passed</strong> And the cart action for &quot;Mango&quot; should show &quot;Add to Cart (1)&quot;</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>adds a product and updates the cart item count <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I add &quot;Apple&quot; to the cart</li><li><strong>passed</strong> Then the checkout item count should be 1</li><li><strong>passed</strong> And the cart action for &quot;Apple&quot; should show &quot;Add to Cart (1)&quot;</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>opens checkout and recalculates the total when quantity changes <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> When I add &quot;Mango&quot; to the cart</li><li><strong>passed</strong> And I open Checkout Items</li><li><strong>passed</strong> Then the cart page should show &quot;Mango&quot; with unit price &quot;$1.00&quot; and quantity 1</li><li><strong>passed</strong> And the grand total should be &quot;$1.00&quot;</li><li><strong>passed</strong> When I increase the quantity of &quot;Mango&quot; once</li><li><strong>passed</strong> Then the quantity of &quot;Mango&quot; should be 2</li><li><strong>passed</strong> And the line total for &quot;Mango&quot; should be &quot;$2.00&quot;</li><li><strong>passed</strong> And the grand total should be &quot;$2.00&quot;</li><li><strong>passed</strong> After</li></ul>
+    </article>
+    <article class="scenario passed">
+      <h2>displays the empty cart when checkout is opened with no items <span>Passed</span></h2>
+      <p>Shopping page core functionality</p>
+      <ul><li><strong>passed</strong> Before</li><li><strong>passed</strong> Given I am signed in and viewing the Shopping page</li><li><strong>passed</strong> Then the checkout item count should be 0</li><li><strong>passed</strong> When I open Checkout Items</li><li><strong>passed</strong> Then the empty cart message should be displayed</li><li><strong>passed</strong> After</li></ul>
+    </article>
+</body>
+</html>

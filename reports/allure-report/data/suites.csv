@@ -1,0 +1,46 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1498","displays the empty cart when checkout is opened with no items","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated user
+  I want to access the Shopping page from Home
+  So that I can browse products","814","redirects signed-out visitors before they can see Shopping navigation","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1256","displays product details and a cart action for catalog products","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to review and manage my cart
+  So that I can verify my order before placing it","1468","places an order and displays confirmation","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1347","filters products by category, price, and search text","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1521","displays product details and a cart action for catalog products","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1462","shows an empty state when a search has no matches and restores products on reset","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to review and manage my cart
+  So that I can verify my order before placing it","1474","lists cart items with unit prices, quantities, and the grand total","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1278","adds a product and updates the cart item count","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to review and manage my cart
+  So that I can verify my order before placing it","2117","shows the empty state and clears all cart items","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1463","adds a product and updates the cart item count","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated user
+  I want to access the Shopping page from Home
+  So that I can browse products","1190","shows Shopping tab and navigates to the Shopping page","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated user
+  I want to access the Shopping page from Home
+  So that I can browse products","1222","preserves the authenticated navigation after opening Shopping","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to review and manage my cart
+  So that I can verify my order before placing it","1632","updates totals when quantities change and an item is removed","","2026-12-29","passed","2026-12-29","","","",""
+"As an authenticated shopper
+  I want to browse and filter products, manage my cart, and review totals
+  So that I can complete shopping tasks reliably","1616","opens checkout and recalculates the total when quantity changes","","2026-12-29","passed","2026-12-29","","","",""

@@ -1,0 +1,19 @@
+{
+  "name": "scriptedqa-bdd-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:home": "node run-home-tests.cjs --tags @home",
+    "test:shopping": "node run-home-tests.cjs --tags @shopping",
+    "test:cart": "node run-home-tests.cjs --tags @cart",
+    "test:all": "node run-home-tests.cjs",
+    "report:open": "allure open ../reports/allure-report"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^3.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

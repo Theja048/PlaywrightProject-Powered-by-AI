@@ -1,0 +1,1879 @@
+[
+  {
+    "description": "  As an authenticated shopper\n  I want to review and manage my cart\n  So that I can verify my order before placing it",
+    "elements": [
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;shows-the-empty-state-and-clears-all-cart-items",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "shows the empty state and clears all cart items",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 310289400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1110440700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the checkout item count should be 0",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9040600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 189241400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the empty cart message should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:126"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8649499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "the Back to Shopping button should be visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3579399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I return to Shopping",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 69063899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I add \"Mango\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70329499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I add \"Apple\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41427799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49883800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I clear all cart items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34688000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "the empty cart message should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:126"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3715400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "no cart item controls should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20250899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "the Back to Shopping button should be visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2402599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 190936500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@cart",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;lists-cart-items-with-unit-prices,-quantities,-and-the-grand-total",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "lists cart items with unit prices, quantities, and the grand total",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 272223099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 25,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 727503800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "I add \"Mango\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 125899199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "I add \"Apple\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30533400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 110293099
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "product",
+                      "price",
+                      "quantity"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Mango",
+                      "$1.00",
+                      "1"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Apple",
+                      "$2.20",
+                      "1"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "the cart should show these items:",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14102800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "the grand total should be \"$3.20\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5133299
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "product"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Mango"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Apple"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 34,
+            "name": "these cart items should have quantity and removal controls:",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31120499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 156042200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@cart",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 23
+          },
+          {
+            "name": "@data-driven",
+            "line": 23
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;updates-totals-when-quantities-change-and-an-item-is-removed",
+        "keyword": "Scenario",
+        "line": 40,
+        "name": "updates totals when quantities change and an item is removed",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 291027199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 41,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 785677399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 42,
+            "name": "I add \"Mango\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36354900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 43,
+            "name": "I add \"Apple\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 98701700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 44,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 91130500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 45,
+            "name": "I increase the quantity of \"Mango\" once",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:111"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48850500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 46,
+            "name": "the quantity of \"Mango\" should be 2",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2926999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 47,
+            "name": "the line total for \"Mango\" should be \"$2.00\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:119"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3932800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 48,
+            "name": "the grand total should be \"$4.20\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1752599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 49,
+            "name": "I decrease the quantity of \"Mango\" once",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30443999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 50,
+            "name": "the quantity of \"Mango\" should be 1",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2108100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 51,
+            "name": "the line total for \"Mango\" should be \"$1.00\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:119"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2063599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 52,
+            "name": "the grand total should be \"$3.20\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1523499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 53,
+            "name": "I remove \"Apple\" from the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 43343600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 54,
+            "name": "\"Apple\" should not be in the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3424099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 55,
+            "name": "\"Mango\" should remain in the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3074200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 56,
+            "name": "the grand total should be \"$1.00\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2026799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 181329099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@cart",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 39
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;places-an-order-and-displays-confirmation",
+        "keyword": "Scenario",
+        "line": 59,
+        "name": "places an order and displays confirmation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 316892600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 60,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 728823800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 61,
+            "name": "I add \"Mango\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 122844999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 62,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 91631400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 63,
+            "name": "I place the order",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60394099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 64,
+            "name": "the order placed confirmation should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:63"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2558799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 65,
+            "name": "the purchase thank-you message should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\cart.steps.ts:67"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3168499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 140826500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@cart",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 58
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "cart-page-core-functionality",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Cart page core functionality",
+    "tags": [
+      {
+        "name": "@cart",
+        "line": 1
+      }
+    ],
+    "uri": "features\\cart.feature"
+  },
+  {
+    "description": "  As an authenticated user\n  I want to access the Shopping page from Home\n  So that I can browse products",
+    "elements": [
+      {
+        "description": "",
+        "id": "home-page-shopping-navigation;shows-shopping-tab-and-navigates-to-the-shopping-page",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "shows Shopping tab and navigates to the Shopping page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 298892399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I open the Scripted QA login page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 349015399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I sign in using username \"admin\" and password \"Pass@9211\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 284246099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I should see the home page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8039399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the Shopping tab should be visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4410700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I select the Shopping tab",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 109053400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the Shopping products page should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4799100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 130811299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@home",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "home-page-shopping-navigation;preserves-the-authenticated-navigation-after-opening-shopping",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "preserves the authenticated navigation after opening Shopping",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 340648600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 20,
+            "name": "I open the Scripted QA login page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 346700899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "I sign in using username \"admin\" and password \"Pass@9211\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 222541699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "I should see the home page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32130900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "I select the Shopping tab",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 117181199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "the Shopping products page should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4218699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "the authenticated navigation controls should remain visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7738999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150106899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@home",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "home-page-shopping-navigation;redirects-signed-out-visitors-before-they-can-see-shopping-navigation",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "redirects signed-out visitors before they can see Shopping navigation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 278168900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 28,
+            "name": "I navigate directly to Home while signed out",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 330963400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "I should be redirected to the login page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48022300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "the Shopping tab should not be available",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\home-shopping-navigation.steps.ts:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2498199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 154284700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@home",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "home-page-shopping-navigation",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Home page Shopping navigation",
+    "tags": [
+      {
+        "name": "@home",
+        "line": 1
+      }
+    ],
+    "uri": "features\\home-shopping-navigation.feature"
+  },
+  {
+    "description": "  As an authenticated shopper\n  I want to browse and filter products, manage my cart, and review totals\n  So that I can complete shopping tasks reliably",
+    "elements": [
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;displays-product-details-and-a-cart-action-for-catalog-products",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "displays product details and a cart action for catalog products",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 343682100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 718668899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "product \"Laptop\" should show category \"electronics\", price \"$1000\", and an Add to Cart action",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15522899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 442396099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 7
+          },
+          {
+            "name": "@data-driven",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;displays-product-details-and-a-cart-action-for-catalog-products",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "displays product details and a cart action for catalog products",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 322568400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 707992099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "product \"Mango\" should show category \"Fruits\", price \"$1\", and an Add to Cart action",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12905799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 213022299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 7
+          },
+          {
+            "name": "@data-driven",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;filters-products-by-category,-price,-and-search-text",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "filters products by category, price, and search text",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 324310600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 19,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 707561299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I filter products by category \"Fruits\" and price \"Under $25\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15684600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "the matching fruit products should be \"Mango, Apple, Dragon Fruit\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21998900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "the product \"Laptop\" should not be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3712800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "I reset the product filters and search for \"Mango\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 112853900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "only the product \"Mango\" should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8304500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 151984100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 17
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;shows-an-empty-state-when-a-search-has-no-matches-and-restores-products-on-reset",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "shows an empty state when a search has no matches and restores products on reset",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 423625799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 28,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 720123100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 29,
+            "name": "I search for \"no-such-product-xyz\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18665899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 30,
+            "name": "the no matching products message should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5128499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "no product cards should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5397100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 32,
+            "name": "I reset all product filters",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:70"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 147374899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 33,
+            "name": "the product \"Mango\" should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5733099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "the product \"Laptop\" should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2612599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 132216599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@negative",
+            "line": 26
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;adds-a-product-and-updates-the-cart-item-count",
+        "keyword": "Scenario Outline",
+        "line": 45,
+        "name": "adds a product and updates the cart item count",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 311577899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 38,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 732519199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "I add \"Mango\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35554100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "the checkout item count should be 1",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5310499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "the cart action for \"Mango\" should show \"Add to Cart (1)\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:86"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5438400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 187447100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 36
+          },
+          {
+            "name": "@data-driven",
+            "line": 36
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;adds-a-product-and-updates-the-cart-item-count",
+        "keyword": "Scenario Outline",
+        "line": 46,
+        "name": "adds a product and updates the cart item count",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 297780099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 38,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 887305000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "I add \"Apple\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 136391199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "the checkout item count should be 1",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3065200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "the cart action for \"Apple\" should show \"Add to Cart (1)\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:86"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2921900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 135637299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 36
+          },
+          {
+            "name": "@data-driven",
+            "line": 36
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;opens-checkout-and-recalculates-the-total-when-quantity-changes",
+        "keyword": "Scenario",
+        "line": 49,
+        "name": "opens checkout and recalculates the total when quantity changes",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 445044500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 50,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 826968799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 51,
+            "name": "I add \"Mango\" to the cart",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32952600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 52,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 121700600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 53,
+            "name": "the cart page should show \"Mango\" with unit price \"$1.00\" and quantity 1",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:99"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7663200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 54,
+            "name": "the grand total should be \"$1.00\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2392499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 55,
+            "name": "I increase the quantity of \"Mango\" once",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:111"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17251000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 56,
+            "name": "the quantity of \"Mango\" should be 2",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2713100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 57,
+            "name": "the line total for \"Mango\" should be \"$2.00\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:119"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2317899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 58,
+            "name": "the grand total should be \"$2.00\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2405600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 153250799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@positive",
+            "line": 48
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "shopping-page-core-functionality;displays-the-empty-cart-when-checkout-is-opened-with-no-items",
+        "keyword": "Scenario",
+        "line": 61,
+        "name": "displays the empty cart when checkout is opened with no items",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 405787700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 62,
+            "name": "I am signed in and viewing the Shopping page",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 693949599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 63,
+            "name": "the checkout item count should be 0",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2645100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 64,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 233957599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 65,
+            "name": "the empty cart message should be displayed",
+            "match": {
+              "location": "file:\\C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright_project\\tests\\step-definitions\\shopping.steps.ts:126"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5113000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 156811099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@shopping",
+            "line": 1
+          },
+          {
+            "name": "@negative",
+            "line": 60
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "shopping-page-core-functionality",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Shopping page core functionality",
+    "tags": [
+      {
+        "name": "@shopping",
+        "line": 1
+      }
+    ],
+    "uri": "features\\shopping.feature"
+  }
+]
